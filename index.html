@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>ResumeAI – Smart Resume Generator</title>
+  <link rel="stylesheet" href="css/style.css"/>
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Sans:ital,wght@0,300;0,400;0,500;1,300&display=swap" rel="stylesheet"/>
+</head>
+<body class="home-page">
+
+  <nav class="navbar">
+    <div class="logo">Resume<span>AI</span></div>
+    <a href="form.html" class="btn-nav">Get Started →</a>
+  </nav>
+
+  <section class="hero">
+    <!-- Left -->
+    <div>
+      <div class="hero-eyebrow">
+        <span class="dot"></span>
+        AI-Powered · Instant · Free
+      </div>
+      <h1>Your Dream Resume,<br/><span class="accent">Built in Minutes.</span></h1>
+      <p class="hero-sub">Stop struggling with formatting and wording. Let AI craft a professional, ATS-friendly resume tailored just for you.</p>
+      <div class="hero-cta">
+        <a href="form.html" class="btn-primary">✦ Create My Resume</a>
+        <a href="#how" class="btn-ghost">See How It Works ↓</a>
+      </div>
+      <div class="hero-stats">
+        <div class="stat-item">
+          <div class="stat-num">2 min</div>
+          <div class="stat-label">Average build time</div>
+        </div>
+        <div class="stat-item">
+          <div class="stat-num">ATS</div>
+          <div class="stat-label">Optimized format</div>
+        </div>
+        <div class="stat-item">
+          <div class="stat-num">2</div>
+          <div class="stat-label">Pro templates</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Right visual -->
+    <div class="hero-visual">
+      <div class="card-float card1"><span class="tag green">✓ ATS Friendly</span></div>
+      <div class="card-float card2"><span class="tag blue">✦ AI Enhanced</span></div>
+      <div class="card-float card3"><span class="tag orange">⬇ PDF Ready</span></div>
+      <div class="resume-mockup">
+        <div class="mock-header"></div>
+        <div class="mock-line w80"></div>
+        <div class="mock-line w60"></div>
+        <div class="mock-divider"></div>
+        <div class="mock-line w90"></div>
+        <div class="mock-line w70"></div>
+        <div class="mock-line w85"></div>
+        <div class="mock-divider"></div>
+        <div class="mock-line w50"></div>
+        <div class="mock-line w75"></div>
+        <div class="mock-line w65" style="width:65%"></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="how-section" id="how">
+    <div class="section-label">How It Works</div>
+    <h2>Three steps to your best resume</h2>
+    <p class="section-sub">
+Create a professional resume in just a few minutes. 
+Our AI improves your content and generates a clean ATS-friendly resume instantly.
+</p>
+    <div class="steps">
+      <div class="step">
+        <div class="step-num">01</div>
+        <h3>Fill Your Details</h3>
+        <p>Enter your name, education, skills, and experience in our clean 5-step form.</p>
+      </div>
+      <div class="step-arrow">→</div>
+      <div class="step">
+        <div class="step-num">02</div>
+        <h3>AI Enhances It</h3>
+        <p>Claude AI rewrites and polishes your content to sound professional and impressive.</p>
+      </div>
+      <div class="step-arrow">→</div>
+      <div class="step">
+        <div class="step-num">03</div>
+        <h3>Download PDF</h3>
+        <p>Pick a template and download your ready-to-send resume instantly.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="features-section">
+    <div class="section-label">Features</div>
+    <h2>Everything you need</h2>
+    <div class="features-grid">
+      <div class="feature-card">
+        <div class="feat-icon">🤖</div>
+        <h3>AI Content Writing</h3>
+        <p>Turns your rough notes into polished professional bullet points with action verbs.</p>
+      </div>
+      <div class="feature-card">
+        <div class="feat-icon">📄</div>
+        <h3>Multiple Templates</h3>
+        <p>Choose from Classic and Modern resume designs that stand out to recruiters.</p>
+      </div>
+      <div class="feature-card">
+        <div class="feat-icon">✅</div>
+        <h3>ATS Optimized</h3>
+        <p>Formatted to pass Applicant Tracking Systems used by top companies.</p>
+      </div>
+      <div class="feature-card">
+        <div class="feat-icon">⚡</div>
+        <h3>Instant PDF Export</h3>
+        <p>Download your resume in seconds, perfectly formatted and ready to send.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA Banner -->
+  <section style="text-align:center;padding:80px 24px;">
+    <p style="color:var(--muted);font-size:0.85rem;letter-spacing:0.1em;text-transform:uppercase;margin-bottom:16px">Ready to get hired?</p>
+    <h2 style="font-family:var(--font-head);font-size:clamp(1.8rem,3vw,2.6rem);font-weight:800;letter-spacing:-0.02em;margin-bottom:28px">Build your resume <span class="accent">right now.</span></h2>
+    <a href="form.html" class="btn-primary" style="font-size:1rem;padding:15px 36px">✦ Start for Free →</a>
+  </section>
+
+  <footer class="footer">
+    <p>ResumeAI – Mini Project &nbsp;|&nbsp; Built with ❤️ for College &nbsp;|&nbsp; Powered by Claude AI</p>
+  </footer>
+
+  <script>
+    // Scroll-triggered animations
+    const observer = new IntersectionObserver(entries => {
+      entries.forEach(e => { if(e.isIntersecting) e.target.classList.add('visible'); });
+    }, { threshold: 0.1 });
+    document.querySelectorAll('.step, .feature-card').forEach(el => {
+      el.style.opacity = '0';
+      el.style.transform = 'translateY(20px)';
+      el.style.transition = 'opacity 0.5s ease, transform 0.5s ease';
+      observer.observe(el);
+    });
+    document.querySelectorAll('.step.visible, .feature-card.visible').forEach(el => {
+      el.style.opacity = '1'; el.style.transform = 'translateY(0)';
+    });
+
+    // Re-check in case already visible
+    document.querySelectorAll('.step, .feature-card').forEach(el => {
+      const rect = el.getBoundingClientRect();
+      if (rect.top < window.innerHeight) {
+        el.style.opacity = '1'; el.style.transform = 'translateY(0)';
+      }
+    });
+  </script>
+</body>
+</html>
